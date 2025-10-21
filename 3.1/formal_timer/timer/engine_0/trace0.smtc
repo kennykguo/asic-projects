@@ -1,0 +1,16 @@
+initial
+assume (= [$auto$async2sync.cc:107:execute$22] false)
+assume (= [$auto$async2sync.cc:116:execute$26] true)
+assume (= [counter] #b1000000000000000)
+
+state 0
+assume (= [clk] false)
+assume (= [cycles] #b1000000000000000)
+assume (= [load] false)
+assume (= [reset] true)
+
+state 1
+assume (= [clk] false)
+assume (= [cycles] #b1000000000000000)
+assume (= [load] false)
+assume (= [reset] false)

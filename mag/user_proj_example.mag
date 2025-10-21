@@ -1,7 +1,7 @@
 magic
 tech sky130A
 magscale 1 2
-timestamp 1758431357
+timestamp 1760329437
 << viali >>
 rect 557273 341853 557307 341887
 rect 558285 341785 558319 341819
@@ -924616,7 +924616,7 @@ rect 557320 2688 557336 2752
 rect 557400 2688 557416 2752
 rect 557480 2688 557488 2752
 rect 557168 2128 557488 2688
-use sky130_fd_sc_hd__inv_2  _137_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__inv_2  _137_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 261924 0 1 4352
 box -38 -48 314 592
@@ -924676,35 +924676,35 @@ use sky130_fd_sc_hd__inv_2  _151_
 timestamp 1688980957
 transform 1 0 240396 0 1 3264
 box -38 -48 314 592
-use sky130_fd_sc_hd__nand2b_1  _152_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__nand2b_1  _152_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 247480 0 -1 5440
 box -38 -48 498 592
-use sky130_fd_sc_hd__o21ai_1  _153_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__o21ai_1  _153_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 248032 0 -1 3264
 box -38 -48 406 592
-use sky130_fd_sc_hd__clkinv_16  _154_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__clkinv_16  _154_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 238188 0 1 4352
 box -38 -48 2246 592
-use sky130_fd_sc_hd__mux2_1  _155_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__mux2_1  _155_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 271676 0 1 2176
 box -38 -48 866 592
-use sky130_fd_sc_hd__and2_1  _156_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__and2_1  _156_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 263948 0 1 2176
 box -38 -48 498 592
-use sky130_fd_sc_hd__nand2_8  _157_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__nand2_8  _157_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 246560 0 -1 3264
 box -38 -48 1510 592
-use sky130_fd_sc_hd__nor2_4  _158_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__nor2_4  _158_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 224296 0 1 2176
 box -38 -48 866 592
-use sky130_fd_sc_hd__nand2_1  _159_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__nand2_1  _159_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 223652 0 1 2176
 box -38 -48 314 592
@@ -924712,7 +924712,7 @@ use sky130_fd_sc_hd__inv_2  _160_
 timestamp 1688980957
 transform 1 0 220432 0 1 2176
 box -38 -48 314 592
-use sky130_fd_sc_hd__a21o_1  _161_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__a21o_1  _161_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 263672 0 1 3264
 box -38 -48 590 592
@@ -924720,11 +924720,11 @@ use sky130_fd_sc_hd__a21o_1  _162_
 timestamp 1688980957
 transform 1 0 264868 0 -1 3264
 box -38 -48 590 592
-use sky130_fd_sc_hd__a32o_1  _163_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__a32o_1  _163_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 264500 0 1 2176
 box -38 -48 774 592
-use sky130_fd_sc_hd__a22o_1  _164_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__a22o_1  _164_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 263212 0 1 2176
 box -38 -48 682 592
@@ -924732,7 +924732,7 @@ use sky130_fd_sc_hd__a32o_1  _165_
 timestamp 1688980957
 transform 1 0 262108 0 -1 4352
 box -38 -48 774 592
-use sky130_fd_sc_hd__o211a_1  _166_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__o211a_1  _166_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 262936 0 1 3264
 box -38 -48 774 592
@@ -924740,11 +924740,11 @@ use sky130_fd_sc_hd__a32o_1  _167_
 timestamp 1688980957
 transform 1 0 265236 0 1 2176
 box -38 -48 774 592
-use sky130_fd_sc_hd__o2111a_1  _168_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__o2111a_1  _168_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 263948 0 -1 3264
 box -38 -48 866 592
-use sky130_fd_sc_hd__and4b_1  _169_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__and4b_1  _169_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 261464 0 1 3264
 box -38 -48 774 592
@@ -924756,11 +924756,11 @@ use sky130_fd_sc_hd__a21o_1  _171_
 timestamp 1688980957
 transform 1 0 245916 0 -1 3264
 box -38 -48 590 592
-use sky130_fd_sc_hd__and2b_1  _172_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__and2b_1  _172_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 257048 0 -1 5440
 box -38 -48 590 592
-use sky130_fd_sc_hd__and3_2  _173_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__and3_2  _173_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 244444 0 1 3264
 box -38 -48 590 592
@@ -924768,7 +924768,7 @@ use sky130_fd_sc_hd__a32o_1  _174_
 timestamp 1688980957
 transform 1 0 260268 0 1 2176
 box -38 -48 774 592
-use sky130_fd_sc_hd__o21a_1  _175_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__o21a_1  _175_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 261372 0 1 4352
 box -38 -48 590 592
@@ -924776,7 +924776,7 @@ use sky130_fd_sc_hd__nand2_1  _176_
 timestamp 1688980957
 transform 1 0 255852 0 1 5440
 box -38 -48 314 592
-use sky130_fd_sc_hd__or2_1  _177_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__or2_1  _177_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 260820 0 1 3264
 box -38 -48 498 592
@@ -924784,7 +924784,7 @@ use sky130_fd_sc_hd__a32o_1  _178_
 timestamp 1688980957
 transform 1 0 257048 0 1 2176
 box -38 -48 774 592
-use sky130_fd_sc_hd__a31o_1  _179_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__a31o_1  _179_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 257324 0 -1 4352
 box -38 -48 682 592
@@ -924796,11 +924796,11 @@ use sky130_fd_sc_hd__a21o_1  _181_
 timestamp 1688980957
 transform 1 0 257600 0 -1 5440
 box -38 -48 590 592
-use sky130_fd_sc_hd__nand3_1  _182_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__nand3_1  _182_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 258060 0 1 4352
 box -38 -48 406 592
-use sky130_fd_sc_hd__and3_1  _183_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__and3_1  _183_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 258796 0 -1 6528
 box -38 -48 498 592
@@ -924812,7 +924812,7 @@ use sky130_fd_sc_hd__o21a_1  _185_
 timestamp 1688980957
 transform 1 0 258152 0 -1 5440
 box -38 -48 590 592
-use sky130_fd_sc_hd__and4_2  _186_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__and4_2  _186_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 251528 0 1 4352
 box -38 -48 774 592
@@ -924904,7 +924904,7 @@ use sky130_fd_sc_hd__o21a_1  _208_
 timestamp 1688980957
 transform 1 0 248584 0 1 5440
 box -38 -48 590 592
-use sky130_fd_sc_hd__and4_4  _209_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__and4_4  _209_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 247572 0 -1 4352
 box -38 -48 866 592
@@ -924932,11 +924932,11 @@ use sky130_fd_sc_hd__nand2_1  _215_
 timestamp 1688980957
 transform 1 0 237820 0 -1 5440
 box -38 -48 314 592
-use sky130_fd_sc_hd__a21o_2  _216_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__a21o_2  _216_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 235612 0 1 3264
 box -38 -48 682 592
-use sky130_fd_sc_hd__xor2_1  _217_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__xor2_1  _217_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 235612 0 1 4352
 box -38 -48 682 592
@@ -924944,11 +924944,11 @@ use sky130_fd_sc_hd__and3_2  _218_
 timestamp 1688980957
 transform 1 0 236164 0 1 5440
 box -38 -48 590 592
-use sky130_fd_sc_hd__and3b_1  _219_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__and3b_1  _219_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 266524 0 1 2176
 box -38 -48 682 592
-use sky130_fd_sc_hd__a221o_1  _220_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__a221o_1  _220_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 236348 0 1 2176
 box -38 -48 774 592
@@ -924988,7 +924988,7 @@ use sky130_fd_sc_hd__nand3_1  _229_
 timestamp 1688980957
 transform 1 0 233772 0 -1 3264
 box -38 -48 406 592
-use sky130_fd_sc_hd__a2bb2o_1  _230_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__a2bb2o_1  _230_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 240672 0 -1 3264
 box -38 -48 774 592
@@ -925088,7 +925088,7 @@ use sky130_fd_sc_hd__and2_1  _254_
 timestamp 1688980957
 transform 1 0 222548 0 1 3264
 box -38 -48 498 592
-use sky130_fd_sc_hd__nand4_1  _255_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__nand4_1  _255_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 227700 0 1 4352
 box -38 -48 498 592
@@ -925172,7 +925172,7 @@ use sky130_fd_sc_hd__mux2_1  _275_
 timestamp 1688980957
 transform 1 0 70748 0 1 3264
 box -38 -48 866 592
-use sky130_fd_sc_hd__dfxtp_4  _276_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__dfxtp_4  _276_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 220708 0 1 2176
 box -38 -48 1786 592
@@ -925240,7 +925240,7 @@ use sky130_fd_sc_hd__dfxtp_4  _292_
 timestamp 1688980957
 transform 1 0 227148 0 1 3264
 box -38 -48 1786 592
-use sky130_fd_sc_hd__dfxtp_2  _293_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__dfxtp_2  _293_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 51060 0 -1 3264
 box -38 -48 1602 592
@@ -925248,7 +925248,7 @@ use sky130_fd_sc_hd__dfxtp_2  _294_
 timestamp 1688980957
 transform 1 0 58972 0 -1 3264
 box -38 -48 1602 592
-use sky130_fd_sc_hd__dfxtp_1  _295_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__dfxtp_1  _295_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 45080 0 -1 4352
 box -38 -48 1510 592
@@ -925304,7 +925304,7 @@ use sky130_fd_sc_hd__dfxtp_1  _308_
 timestamp 1688980957
 transform 1 0 70104 0 -1 3264
 box -38 -48 1510 592
-use sky130_fd_sc_hd__buf_1  _440_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__buf_1  _440_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 557888 0 -1 39168
 box -38 -48 314 592
@@ -925408,7 +925408,7 @@ use sky130_fd_sc_hd__buf_1  _465_
 timestamp 1688980957
 transform 1 0 159068 0 1 2176
 box -38 -48 314 592
-use sky130_fd_sc_hd__clkbuf_1  _466_ dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__clkbuf_1  _466_ pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 162380 0 1 2176
 box -38 -48 314 592
@@ -925428,7 +925428,7 @@ use sky130_fd_sc_hd__buf_1  _470_
 timestamp 1688980957
 transform 1 0 175996 0 1 2176
 box -38 -48 314 592
-use sky130_fd_sc_hd__diode_2  ANTENNA_1 dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__diode_2  ANTENNA_1 pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 272688 0 1 2176
 box -38 -48 222 592
@@ -928488,11 +928488,11 @@ use sky130_fd_sc_hd__diode_2  ANTENNA_wire143_A
 timestamp 1688980957
 transform 1 0 260452 0 -1 6528
 box -38 -48 222 592
-use sky130_fd_sc_hd__clkbuf_16  clkbuf_0_counter.clk dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__clkbuf_16  clkbuf_0_counter.clk pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 153180 0 1 3264
 box -38 -48 1878 592
-use sky130_fd_sc_hd__clkbuf_8  clkbuf_2_0_0_counter.clk dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__clkbuf_8  clkbuf_2_0_0_counter.clk pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 99820 0 1 3264
 box -38 -48 1050 592
@@ -928512,11 +928512,11 @@ use sky130_fd_sc_hd__clkbuf_8  fanout124
 timestamp 1688980957
 transform 1 0 71576 0 -1 3264
 box -38 -48 1050 592
-use sky130_fd_sc_hd__buf_8  fanout144 dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__buf_8  fanout144 pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 249320 0 1 2176
 box -38 -48 1142 592
-use sky130_ef_sc_hd__decap_12  FILLER_0_0_3 dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_ef_sc_hd__decap_12  FILLER_0_0_3 pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 1380 0 1 2176
 box -38 -48 1142 592
@@ -928524,7 +928524,7 @@ use sky130_ef_sc_hd__decap_12  FILLER_0_0_15
 timestamp 1688980957
 transform 1 0 2484 0 1 2176
 box -38 -48 1142 592
-use sky130_fd_sc_hd__fill_1  FILLER_0_0_27 dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__fill_1  FILLER_0_0_27 pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 3588 0 1 2176
 box -38 -48 130 592
@@ -928536,7 +928536,7 @@ use sky130_ef_sc_hd__decap_12  FILLER_0_0_41
 timestamp 1688980957
 transform 1 0 4876 0 1 2176
 box -38 -48 1142 592
-use sky130_fd_sc_hd__decap_3  FILLER_0_0_53 dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__decap_3  FILLER_0_0_53 pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 5980 0 1 2176
 box -38 -48 314 592
@@ -928552,7 +928552,7 @@ use sky130_fd_sc_hd__decap_3  FILLER_0_0_81
 timestamp 1688980957
 transform 1 0 8556 0 1 2176
 box -38 -48 314 592
-use sky130_fd_sc_hd__decap_8  FILLER_0_0_85 dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__decap_8  FILLER_0_0_85 pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 8924 0 1 2176
 box -38 -48 774 592
@@ -928560,7 +928560,7 @@ use sky130_fd_sc_hd__decap_3  FILLER_0_0_93
 timestamp 1688980957
 transform 1 0 9660 0 1 2176
 box -38 -48 314 592
-use sky130_fd_sc_hd__fill_2  FILLER_0_0_113 dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__fill_2  FILLER_0_0_113 pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 11500 0 1 2176
 box -38 -48 222 592
@@ -928680,7 +928680,7 @@ use sky130_fd_sc_hd__fill_2  FILLER_0_0_272
 timestamp 1688980957
 transform 1 0 26128 0 1 2176
 box -38 -48 222 592
-use sky130_fd_sc_hd__decap_4  FILLER_0_0_276 dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__decap_4  FILLER_0_0_276 pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 26496 0 1 2176
 box -38 -48 406 592
@@ -928760,7 +928760,7 @@ use sky130_fd_sc_hd__fill_2  FILLER_0_0_381
 timestamp 1688980957
 transform 1 0 36156 0 1 2176
 box -38 -48 222 592
-use sky130_fd_sc_hd__decap_6  FILLER_0_0_385 dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__decap_6  FILLER_0_0_385 pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 36524 0 1 2176
 box -38 -48 590 592
@@ -2589304,15 +2589304,15 @@ use sky130_fd_sc_hd__fill_2  FILLER_0_638_6057
 timestamp 1688980957
 transform 1 0 558348 0 1 349248
 box -38 -48 222 592
-use sky130_fd_sc_hd__dlygate4sd3_1  hold1 dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__dlygate4sd3_1  hold1 pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 341964 0 1 2176
 box -38 -48 774 592
-use sky130_fd_sc_hd__clkbuf_2  hold2 dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__clkbuf_2  hold2 pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 295596 0 -1 3264
 box -38 -48 406 592
-use sky130_fd_sc_hd__clkdlybuf4s25_1  hold3 dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__clkdlybuf4s25_1  hold3 pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 252816 0 -1 3264
 box -38 -48 774 592
@@ -2589356,7 +2589356,7 @@ use sky130_fd_sc_hd__dlygate4sd3_1  hold13
 timestamp 1688980957
 transform 1 0 301116 0 -1 3264
 box -38 -48 774 592
-use sky130_fd_sc_hd__dlymetal6s2s_1  hold14 dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__dlymetal6s2s_1  hold14 pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 276828 0 1 3264
 box -38 -48 958 592
@@ -2589540,7 +2589540,7 @@ use sky130_fd_sc_hd__dlygate4sd3_1  hold59
 timestamp 1688980957
 transform 1 0 330924 0 1 2176
 box -38 -48 774 592
-use sky130_fd_sc_hd__buf_2  hold60 dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__buf_2  hold60 pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 285660 0 -1 3264
 box -38 -48 406 592
@@ -2590292,11 +2590292,11 @@ use sky130_fd_sc_hd__buf_2  input31
 timestamp 1688980957
 transform 1 0 326600 0 -1 3264
 box -38 -48 406 592
-use sky130_fd_sc_hd__clkbuf_4  input32 dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__clkbuf_4  input32 pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 329728 0 -1 3264
 box -38 -48 590 592
-use sky130_fd_sc_hd__buf_4  input33 dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__buf_4  input33 pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 333500 0 -1 3264
 box -38 -48 590 592
@@ -2590316,7 +2590316,7 @@ use sky130_fd_sc_hd__buf_8  input37
 timestamp 1688980957
 transform 1 0 9568 0 -1 3264
 box -38 -48 1142 592
-use sky130_fd_sc_hd__buf_12  input38 dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__buf_12  input38 pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 11776 0 1 3264
 box -38 -48 1510 592
@@ -2590324,7 +2590324,7 @@ use sky130_fd_sc_hd__buf_8  input39
 timestamp 1688980957
 transform 1 0 15456 0 1 2176
 box -38 -48 1142 592
-use sky130_fd_sc_hd__buf_6  input40 dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__buf_6  input40 pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 52900 0 1 2176
 box -38 -48 866 592
@@ -2595788,7 +2595788,7 @@ use sky130_fd_sc_hd__decap_3  PHY_1277
 timestamp 1688980957
 transform -1 0 558808 0 1 349248
 box -38 -48 314 592
-use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_1278 dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_1278 pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 3680 0 1 2176
 box -38 -48 130 592
@@ -2872700,7 +2872700,7 @@ use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_70505
 timestamp 1688980957
 transform 1 0 557520 0 1 349248
 box -38 -48 130 592
-use sky130_fd_sc_hd__conb_1  user_proj_example_145 dependencies/pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
+use sky130_fd_sc_hd__conb_1  user_proj_example_145 pdks/sky130A/libs.ref/sky130_fd_sc_hd/mag
 timestamp 1688980957
 transform 1 0 286028 0 1 2176
 box -38 -48 314 592

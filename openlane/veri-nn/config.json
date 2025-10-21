@@ -1,0 +1,51 @@
+{
+    "DESIGN_NAME": "neural_network_top",
+    "VERILOG_FILES": [
+        "dir::src/neural_network_top.v",
+        "dir::src/inference_engine.v",
+        "dir::src/vga_controller.v",
+        "dir::src/image_memory.v",
+        "dir::src/matrix_multiply.v",
+        "dir::src/relu.v",
+        "dir::src/argmax.v",
+        "dir::src/matrix1.v",
+        "dir::src/matrix2.v",
+        "dir::src/matrix3.v",
+        "dir::src/matrix4.v",
+        "dir::src/mm1_memory.v",
+        "dir::src/mm2_memory.v",
+        "dir::src/mm3_memory.v",
+        "dir::src/mm4_memory.v",
+        "dir::src/relu1_memory.v",
+        "dir::src/relu2_memory.v",
+        "dir::src/relu3_memory.v"
+    ],
+    "CLOCK_PORT": "CLOCK_50",
+    "CLOCK_PERIOD": 20.0,
+
+    "FP_CORE_UTIL": 10,
+    "PL_TARGET_DENSITY": 0.12,
+
+    "FP_PDN_MULTILAYER": false,
+
+    "SYNTH_STRATEGY": "DELAY 0",
+    "SYNTH_MAX_FANOUT": 4,
+
+    "PL_RESIZER_DESIGN_OPTIMIZATIONS": true,
+    "PL_RESIZER_TIMING_OPTIMIZATIONS": false,
+
+    "GLB_RESIZER_TIMING_OPTIMIZATIONS": false,
+
+    "DIODE_INSERTION_STRATEGY": 3,
+
+    "GRT_OVERFLOW_ITERS": 150,
+
+    "RUN_CVC": false,
+
+    "pdk::sky130*": {
+        "FP_CORE_UTIL": 10,
+        "scl::sky130_fd_sc_hd": {
+            "CLOCK_PERIOD": 25.0
+        }
+    }
+}

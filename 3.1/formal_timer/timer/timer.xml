@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2025-10-12T12:28:50" hostname="kennykguo-Alienware-Aurora-R12" package="timer" id="0" name="default" tests="1" errors="0" failures="0" time="0" skipped="0">
+<properties>
+<property name="os" value="Linux"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="build execution" time="0">
+</testcase>
+<testcase classname="default" name="Property COVER in timer at timer.v:37.9-37.20" time="0" type="COVER" location="timer.v:37.9-37.20" id="_witness_.check_cover_timer_v_37_8" tracefile="engine_0/trace0.vcd">
+</testcase>
+<system-out>SBY 12:28:49 [timer] Removing directory '/home/kennykguo/asic-projects/3.1/formal_timer/timer'.
+SBY 12:28:49 [timer] Copy '/home/kennykguo/asic-projects/3.1/formal_timer/timer.v' to '/home/kennykguo/asic-projects/3.1/formal_timer/timer/src/timer.v'.
+SBY 12:28:50 [timer] engine_0: smtbmc
+SBY 12:28:50 [timer] base: starting process &quot;cd timer/src; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY 12:28:50 [timer] base: finished (returncode=0)
+SBY 12:28:50 [timer] prep: starting process &quot;cd timer/model; yosys -ql design_prep.log design_prep.ys&quot;
+SBY 12:28:50 [timer] prep: finished (returncode=0)
+SBY 12:28:50 [timer] smt2: starting process &quot;cd timer/model; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY 12:28:50 [timer] smt2: finished (returncode=0)
+SBY 12:28:50 [timer] engine_0: starting process &quot;cd timer; yosys-smtbmc --presat --unroll -c --noprogress -t 20  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2&quot;
+SBY 12:28:50 [timer] engine_0: ##   0:00:00  Solver: yices
+SBY 12:28:50 [timer] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY 12:28:50 [timer] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY 12:28:50 [timer] engine_0: ##   0:00:00  Reached cover statement in step 1 at timer: timer.v:37.9-37.20 (_witness_.check_cover_timer_v_37_8)
+SBY 12:28:50 [timer] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY 12:28:50 [timer] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY 12:28:50 [timer] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY 12:28:50 [timer] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY 12:28:50 [timer] engine_0: ##   0:00:00  Status: passed
+SBY 12:28:50 [timer] engine_0: finished (returncode=0)
+SBY 12:28:50 [timer] engine_0: Status returned by engine: pass
+SBY 12:28:50 [timer] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 12:28:50 [timer] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 12:28:50 [timer] summary: engine_0 (smtbmc) returned pass
+SBY 12:28:50 [timer] summary: cover trace: timer/engine_0/trace0.vcd
+SBY 12:28:50 [timer] summary:   reached cover statement timer._witness_.check_cover_timer_v_37_8 at timer.v:37.9-37.20 step 1
+SBY 12:28:50 [timer] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

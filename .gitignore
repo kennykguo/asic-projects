@@ -12,3 +12,18 @@
 /dependencies
 /mgmt_core_wrapper
 /logs
+
+
+# asic build artifacts
+*.gds
+*.mag
+*.odb
+*.spef
+*.def
+*.ext
+openlane/*/runs/*/
+gds/
+mag/
+spef/
+def/
+spi/
